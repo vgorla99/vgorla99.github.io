@@ -331,6 +331,20 @@ ul, ol { list-style: none; }
 .way li { display: grid; grid-template-columns: 18px 1fr; gap: 10px; font-size: 16px; }
 .way li::before { content: ''; width: 10px; height: 3px; background: var(--red); margin-top: .7em; }
 .way-for { font-size: 15px; color: var(--subtle); border-top: 1px solid var(--line); padding-top: 16px; }
+.ways--kit { grid-template-columns: repeat(4, 1fr); }
+.way .way-price { font-family: var(--ff-d); font-size: clamp(40px, 4vw, 52px); font-weight: 800; line-height: 1; color: var(--gi); }
+.way-price small { font-family: var(--ff-b); font-size: 15px; font-weight: 500; color: var(--subtle); margin-left: 4px; }
+.ways--kit .way ul { align-content: start; }
+.ways--kit .btn { align-self: stretch; justify-content: center; text-align: center; }
+.kit-free { border: 1px solid var(--line-h); border-bottom: none; padding: 16px clamp(24px, 3vw, 36px); color: var(--muted); }
+.kit-free strong { color: var(--red-hi); margin-right: 8px; }
+.row-links { display: flex; flex-wrap: wrap; gap: 12px 28px; }
+.kit-note { margin-top: 16px; font-size: 15px; color: var(--subtle); }
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .ways--kit { grid-template-columns: repeat(2, 1fr); }
+  .ways--kit .way:nth-child(3) { border-left: none; }
+  .ways--kit .way:nth-child(n+3) { border-top: 1px solid var(--line-h); }
+}
 
 /* Know-how: architecture / security / integrations */
 .know { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(28px, 4vw, 56px); }
