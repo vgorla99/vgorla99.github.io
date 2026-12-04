@@ -44,6 +44,7 @@ Sell setup help and support for Creator Kit. The kit itself stays free on GitHub
 | Monthly support | €49/month | fixes, monthly content-plan review |
 
 ## Tasks
+- [x] `creator-kit.html`: own page for the Instagram bio link (hero, how it works, prices, FAQ, WhatsApp). Services keeps a one-line teaser
 - [x] `services.html`: Creator Kit section after #ways (DE + EN), 4 paid cards + free GitHub line, Gumroad buttons
 - [x] Nav link "Creator Kit" on services and home (desktop + mobile)
 - [x] `index.html`: Creator Kit row in "What I'm building"

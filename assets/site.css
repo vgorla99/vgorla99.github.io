@@ -340,6 +340,14 @@ ul, ol { list-style: none; }
 .kit-free strong { color: var(--red-hi); margin-right: 8px; }
 .row-links { display: flex; flex-wrap: wrap; gap: 12px 28px; }
 .kit-note { margin-top: 16px; font-size: 15px; color: var(--subtle); }
+.kit-eyebrow { font-size: 14px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--red-hi); margin-bottom: 16px; }
+.kit-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(16px, 2vw, 24px); list-style: none; padding: 0; }
+.kit-steps li { border-top: 3px solid var(--red); padding-top: 16px; }
+.kit-steps strong { font-family: var(--ff-d); font-size: 24px; font-weight: 800; text-transform: uppercase; }
+.kit-steps p { color: var(--muted); margin-top: 8px; }
+.kit-fig { margin-top: clamp(32px, 4vw, 48px); border: 1px solid var(--line-h); }
+.kit-fig img { width: 100%; height: auto; display: block; }
+@media (max-width: 859px) { .kit-steps { grid-template-columns: 1fr; } }
 @media (min-width: 1024px) and (max-width: 1279px) {
   .ways--kit { grid-template-columns: repeat(2, 1fr); }
   .ways--kit .way:nth-child(3) { border-left: none; }
