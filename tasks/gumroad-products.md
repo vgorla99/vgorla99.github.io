@@ -10,7 +10,7 @@ Currency: EUR. Gumroad collects and pays EU VAT for you.
 
 - **Type:** Digital product
 - **Price:** €29
-- **Permalink:** `creator-kit-diy` → https://vgorla99.gumroad.com/l/creator-kit-diy
+- **Permalink:** `creator-kit-diy` → https://g9training.gumroad.com/l/creator-kit-diy
 - **Files to upload:** the PDF install-and-use guide, the brand templates (zip)
 
 **Description**
@@ -30,7 +30,7 @@ You need a computer (Windows or Mac) and a Claude Pro plan or higher. The kit it
 
 - **Type:** Digital product (or "Call" if Gumroad offers it in your account)
 - **Price:** €99
-- **Permalink:** `creator-kit-setup` → https://vgorla99.gumroad.com/l/creator-kit-setup
+- **Permalink:** `creator-kit-setup` → https://g9training.gumroad.com/l/creator-kit-setup
 - **After purchase message:** "Thanks! Send me a WhatsApp or reply to this email with two or three times that suit you, and I'll send the call link."
 
 **Description**
@@ -51,7 +51,7 @@ You need a computer (Windows or Mac) and a Claude Pro plan or higher.
 
 - **Type:** Digital product
 - **Price:** €290
-- **Permalink:** `creator-kit-done` → https://vgorla99.gumroad.com/l/creator-kit-done
+- **Permalink:** `creator-kit-done` → https://g9training.gumroad.com/l/creator-kit-done
 - **After purchase message:** "Thanks! Reply to this email or send me a WhatsApp and we'll plan your setup and your first posts."
 
 **Description**
@@ -72,7 +72,7 @@ You need a computer (Windows or Mac) and a Claude Pro plan or higher.
 
 - **Type:** Membership
 - **Price:** €49 a month (monthly)
-- **Permalink:** `creator-kit-support` → https://vgorla99.gumroad.com/l/creator-kit-support
+- **Permalink:** `creator-kit-support` → https://g9training.gumroad.com/l/creator-kit-support
 
 **Description**
 
