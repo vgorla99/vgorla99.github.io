@@ -168,8 +168,8 @@ html.classList.add('js');
 
 /* ── 3D scroll reveal: tag groups, stagger siblings with --i ── */
 (function () {
-  const groups = ['.sec-head', '.pin-stick', '.rows > .row', '.proof', '.know', '.quiz', '.faq', '.contact-grid', '.final .wrap'];
-  const children = { '.proof': '.case', '.know': ':scope > div', '.faq': 'details', '.contact-grid': ':scope > *', '.final .wrap': ':scope > *', '.sec-head': ':scope > *', '.quiz': ':scope > *' };
+  const groups = ['.sec-head', '.pin-stick', '.rows > .row', '.proof', '.know', '.quiz', '.faq', '.contact-grid', '.final .wrap', '.k-vs', '.k-feats', '.k-week', '.k-guide', '.k-table-wrap', '.k-me'];
+  const children = { '.proof': '.case', '.know': ':scope > div', '.faq': 'details', '.contact-grid': ':scope > *', '.final .wrap': ':scope > *', '.sec-head': ':scope > *', '.quiz': ':scope > *', '.k-vs': ':scope > *', '.k-feats': ':scope > *', '.k-week': 'li', '.k-guide': ':scope > *', '.k-me': ':scope > *' };
   const targets = [];
   groups.forEach(sel => document.querySelectorAll(sel).forEach(g => {
     const kids = children[sel] ? [...g.querySelectorAll(children[sel])] : [g];
@@ -296,3 +296,15 @@ html.classList.add('js');
 
 setLang(lang() === 'de' ? 'de' : 'en');
 document.querySelectorAll('[data-year]').forEach(el => { el.textContent = new Date().getFullYear(); });
+
+/* ── Creator Kit: mobile price bar, shown after the hero, hidden over prices and the final CTA ── */
+(function () {
+  const bar = document.getElementById('kSticky');
+  const hero = document.querySelector('.svc-hero');
+  if (!bar || !hero || !('IntersectionObserver' in window)) return;
+
+  const seen = new Map();
+  const update = () => bar.classList.toggle('on', ![...seen.values()].some(Boolean));
+  const io = new IntersectionObserver(es => { es.forEach(e => seen.set(e.target, e.isIntersecting)); update(); });
+  [hero, document.getElementById('prices'), document.getElementById('contact')].forEach(el => el && io.observe(el));
+})();
